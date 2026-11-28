@@ -7,6 +7,8 @@ jobs:
   myFirstJob:
     runs-on: ubuntu-latest
     steps:
+      - name: My first action
+        uses: actions/checkout@v4
       - name: My first step
         run: printenv
       - name: Myy second command
