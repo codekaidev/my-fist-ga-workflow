@@ -14,3 +14,6 @@ jobs:
           echo "Amigos code"
           echo "Hello world" > file.txt
           ls
+          echo file.txt
+      - name: Sleep step
+        run: sleep 20
