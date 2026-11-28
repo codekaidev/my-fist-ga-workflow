@@ -19,8 +19,6 @@ jobs:
           cat file.txt
       - name: Sleep step
         run: sleep 0
-      - name: My first action
-        uses: actions/checkout@v4
       - name: ls repo
         run: |
           ls
