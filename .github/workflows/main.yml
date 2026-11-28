@@ -1,0 +1,16 @@
+name: My first workflow
+on:
+  push:
+    branches:
+      - main
+jobs:
+  myFirstJob:
+    runs-on: ubuntu-latest
+    steps:
+      - name: My first step
+        run: printenv
+      - name: Myy second command
+        run: |
+          echo "Amigos code"
+          echo "Hello world" > file.txt
+          ls
